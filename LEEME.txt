@@ -1,0 +1,138 @@
+================================================================================
+  SISTEMA DE SIMULACIÓN - VARIABLES ALEATORIAS Y MONTE CARLO
+  Creado por: Antonio Az
+================================================================================
+
+🚀 INICIO RÁPIDO
+================================================================================
+
+PRIMERA VEZ (Windows):
+  1. Doble click en: run.bat
+  2. Espera 2-3 minutos mientras se configura todo
+  3. ¡Listo! La aplicación se abrirá automáticamente
+
+PRIMERA VEZ (Linux/Mac):
+  1. Abrir terminal en esta carpeta
+  2. Ejecutar: chmod +x run.sh
+  3. Ejecutar: ./run.sh
+
+DESPUÉS DE LA PRIMERA VEZ:
+  • Se creará un acceso directo: "Iniciar Sistema Simulacion"
+  • Solo haz DOBLE CLICK en ese archivo
+  • La aplicación se abrirá INSTANTÁNEAMENTE
+
+================================================================================
+📚 DOCUMENTACIÓN DISPONIBLE
+================================================================================
+
+INICIO_RAPIDO.md        → Guía para empezar en 5 minutos
+README.md               → Documentación completa del proyecto
+GUIA_USUARIO.md         → Manual detallado de uso paso a paso
+CONTRIBUTING.md         → Cómo contribuir al proyecto
+ESTRUCTURA_PROYECTO.md  → Documentación técnica
+
+================================================================================
+✨ CARACTERÍSTICAS PRINCIPALES
+================================================================================
+
+📊 GENERACIÓN DE VARIABLES ALEATORIAS
+   • Generador LCG personalizado (no usa random() de Python)
+   • Distribuciones: Binomial, Poisson, Exponencial, Normal
+   • Visualización con histogramas
+   • Exportación a TXT/CSV
+
+📈 PRUEBAS DE BONDAD DE AJUSTE
+   • Chi-cuadrado (discretas y continuas)
+   • Kolmogorov-Smirnov (continuas)
+   • Shapiro-Wilk (normalidad)
+   • Gráficos Q-Q y comparación de distribuciones
+
+🎲 SIMULACIÓN MONTE CARLO
+   • Integración numérica con animación en tiempo real
+   • 8 funciones predefinidas + funciones personalizadas
+   • Visualización de convergencia
+   • Comparación con valor real
+
+🎨 INTERFAZ GRÁFICA
+   • Tema claro y oscuro
+   • Scroll vertical en todas las pestañas
+   • Diseño minimalista e intuitivo
+   • Navegación por pestañas
+
+================================================================================
+🔧 REQUISITOS
+================================================================================
+
+• Python 3.8 o superior
+• Sistema operativo: Windows, Linux, macOS
+• 500 MB de espacio libre
+• Conexión a internet (solo primera vez, para instalar dependencias)
+
+================================================================================
+❓ SOLUCIÓN DE PROBLEMAS
+================================================================================
+
+PROBLEMA: "Python no está instalado"
+SOLUCIÓN: 
+  • Descargar desde: https://python.org
+  • Durante instalación: ☑ Add Python to PATH
+
+PROBLEMA: "No veo el acceso directo"
+SOLUCIÓN:
+  • Ejecuta run.bat una vez más
+  • Se creará automáticamente en esta misma carpeta
+
+PROBLEMA: "Error al instalar dependencias"
+SOLUCIÓN:
+  • Abrir terminal/cmd en esta carpeta
+  • Ejecutar: pip install --upgrade pip
+  • Ejecutar: pip install -r requirements.txt
+
+================================================================================
+📦 CONTENIDO DEL PROYECTO
+================================================================================
+
+▶️ Iniciar Sistema Simulacion  ← USA ESTE (se crea automáticamente)
+run.bat / run.sh              ← Script de primera configuración
+main.py                       ← Archivo principal Python
+requirements.txt              ← Dependencias necesarias
+LICENSE                       ← Licencia MIT
+
+gui/                          ← Interfaces gráficas
+core/                         ← Algoritmos y lógica
+utils/                        ← Utilidades (gráficos, archivos)
+data/                         ← Datos y ejemplos
+
+================================================================================
+📧 CONTACTO Y SOPORTE
+================================================================================
+
+Creado por: Antonio Az
+Versión: 1.0.0
+Licencia: MIT
+
+Para reportar problemas o sugerencias:
+• Consulta la documentación en README.md
+• Revisa GUIA_USUARIO.md para ayuda detallada
+
+================================================================================
+💡 TIPS IMPORTANTES
+================================================================================
+
+✓ La primera ejecución tarda 2-3 minutos (configuración automática)
+✓ Después es INSTANTÁNEO usando el acceso directo
+✓ El acceso directo se crea EN ESTA CARPETA (no en el escritorio)
+✓ Puedes mover toda la carpeta a donde quieras (es portable)
+✓ Para compartir: comprime esta carpeta (sin incluir venv/)
+✓ El receptor solo ejecuta run.bat y todo funciona
+
+================================================================================
+¡GRACIAS POR USAR ESTE SISTEMA!
+================================================================================
+
+Si encuentras útil este proyecto, considera:
+• Compartirlo con tus compañeros
+• Dejar una estrella en GitHub (si está publicado)
+• Reportar bugs o sugerir mejoras
+
+--- Antonio Az ---
